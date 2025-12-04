@@ -17,5 +17,6 @@ def get_course_info():
     return {
         "course": "IEE 305",
         "title": "Information Systems Engineering",
-        "semester": "Fall 2025"
+        "semester": "Fall 2025",
+        "instructor": "Professor <Emmanuel Gonzalez>"
     }
